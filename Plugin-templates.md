@@ -18,6 +18,7 @@
 
 <details>
   <summary>Template</summary>
+
 ```js
 const API = 'https://...'
 const CDN = 'https://...'
